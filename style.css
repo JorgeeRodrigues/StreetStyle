@@ -474,4 +474,154 @@ footer{
         width:70px;
     }
 
+    /* MOBILE */
+
+@media (max-width: 768px){
+
+    header{
+        padding:10px 5%;
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .logo img{
+        width:65px;
+    }
+
+    nav{
+        gap:12px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    nav a{
+        font-size:14px;
+    }
+
+    .insta-btn{
+        font-size:14px;
+        padding:8px 15px;
+    }
+
+    .hero{
+        min-height:90vh;
+        text-align:center;
+        justify-content:center;
+        padding:120px 5% 40px;
+    }
+
+    .hero-text{
+        max-width:100%;
+    }
+
+    .hero h1{
+        font-size:42px;
+        line-height:1.1;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .hero-buttons{
+        justify-content:center;
+    }
+
+    .hero-buttons a{
+        width:100%;
+        max-width:300px;
+        text-align:center;
+    }
+
+    section{
+        padding:40px 5%;
+    }
+
+    section h2{
+        font-size:28px;
+    }
+
+    .cards,
+    .product-grid,
+    .catalog-grid,
+    .lookbook-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .product img,
+    .catalog-card img{
+        height:250px;
+    }
+
+    .look-item img{
+        height:320px;
+    }
+
+    .page{
+        padding-top:170px;
+    }
+
+    .page h1{
+        font-size:32px;
+    }
+
+    .cta h2{
+        font-size:30px;
+    }
+
+    .cta a{
+        width:100%;
+        justify-content:center;
+    }
+
+    .contact-form{
+        width:100%;
+    }
+
+    .whatsapp-float{
+        width:55px;
+        height:55px;
+        font-size:28px;
+        right:15px;
+        bottom:15px;
+    }
+
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 480px){
+
+    .hero h1{
+        font-size:32px;
+    }
+
+    .hero p{
+        font-size:15px;
+    }
+
+    section h2{
+        font-size:24px;
+    }
+
+    .page h1{
+        font-size:28px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    .product img,
+    .catalog-card img{
+        height:220px;
+    }
+
+    .look-item img{
+        height:280px;
+    }
+
+}
+
 }
